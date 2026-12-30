@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meng Chiang — Cloud Engineering &amp; Computer Vision</title>
+<meta name="description" content="Meng Chiang, a cloud engineer and PhD candidate at National Taiwan Normal University. Azure, AI security, and action recognition in video.">
+<link rel="canonical" href="https://mengchiang.github.io/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="./" aria-label="Meng Chiang home"><img src="mark.svg" width="36" height="36" alt="">Meng Chiang</a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#background">Background</a><a href="https://github.com/MengChiang">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">Cloud engineering &amp; computer vision</p>
+<h1>Meng Chiang</h1>
+<p class="lead">I build cloud systems on Azure and study how computers recognize actions in video.</p>
+<p>At National Taiwan Normal University, I’m a PhD candidate working on a question that sounds simple until you watch a sushi chef at work. Where does one movement end and the next begin?</p>
+</div>
+<figure>
+<figcaption><span>Action localization</span><span>Fig. 01</span></figcaption>
+<svg id="plot" viewBox="0 0 400 172" role="img" aria-label="Illustrative action scores over twelve seconds. The highest score moves from cutting to shaping to plating.">
+<defs><pattern id="grid" width="30" height="25" patternUnits="userSpaceOnUse" x="20" y="10"><path d="M0 25V0H30" fill="none" stroke="#375264" stroke-width="1"/></pattern></defs>
+<rect x="20" y="10" width="360" height="126" fill="url(#grid)"/>
+<g fill="none" stroke-width="2.8">
+<path stroke="#ffc573" d="M20 123C32 120 35 110 47 57S70 43 79 40 95 14 108 46 120 39 139 79 151 113 175 120 245 117 270 124 335 119 380 125"/>
+<path stroke="#65e3c3" d="M20 128Q50 119 72 125T117 115C147 105 145 44 167 41S189 61 201 38 223 19 237 42 253 34 266 70 294 126 318 122 344 128 380 118"/>
+<path stroke="#afbaff" d="M20 118Q56 129 110 121T182 127 234 121C260 116 264 78 280 62S300 21 311 37 333 12 344 48 358 84 380 112"/>
+</g>
+<path id="cursor" d="M200 8V136" stroke="white" stroke-dasharray="4 3"/>
+<g fill="#b5cbd5" font-size="11" font-family="monospace" text-anchor="middle"><text x="20" y="157">0s</text><text x="110" y="157">3s</text><text x="200" y="157">6s</text><text x="290" y="157">9s</text><text x="380" y="157">12s</text></g>
+</svg>
+<div class="key"><span>Cutting</span><span>Shaping</span><span>Plating</span></div>
+<input aria-label="Explore the example timeline in seconds" id="time" type="range" min="0" max="12" value="6" step=".1">
+<div class="readout"><output id="action" for="time">6.0 s · Shaping</output><small>Illustrative data</small></div>
+</figure>
+</section>
+<section id="work"><h2>Selected work</h2>
+<article><div class="label">01 / Research</div><div><h3>NUYL Sushi</h3>
+<p>A short clip can tell us what a chef is doing. An unedited recording also asks us to find when it happens. I work on both tasks, from converting video annotations to comparing recognition results across participants.</p>
+<p>The public repository includes the research code and evaluation workflow. Participant recordings and sensor data stay private.</p>
+<a href="https://github.com/lemonlab-ai/nuyl-sushi">Explore the research code ↗</a></div></article>
+<article><div class="label">02 / Windows</div><div><h3>Network Traffic Guard</h3>
+<p>My PC can stay connected to Wi-Fi while traffic moves to a metered connection. I built a Windows tray app that shows the default route, tracks network usage, and alerts me when the route changes.</p>
+<a href="https://github.com/MengChiang/NetworkTrafficGuard">View the Windows app ↗</a></div></article>
+<article><div class="label">03 / Current interests</div><div><h3>Access control for enterprise AI</h3>
+<p>When someone loses access to a document, what happens to the answers an AI assistant has already generated from it? I’m interested in how Azure applications handle permission changes across search indexes, cached answers, and conversation history.</p></div></article>
+</section>
+<section id="background"><h2>Education &amp; teaching</h2>
+<article><div class="label">Doctoral research</div><div><h3>National Taiwan Normal University</h3><p>PhD candidate in Computer Science and Information Engineering. My research focuses on video understanding and human action recognition.</p></div></article>
+<article><div class="label">Previous studies</div><div><h3>Niigata University</h3><p>Doctoral studies in the Department of Electrical and Information Engineering, with a focus on Information Engineering. I withdrew before completing the degree.</p></div></article>
+<article><div class="label">Teaching</div><div><h3>National Chin-Yi University of Technology</h3><p>Former adjunct faculty member in the Department of Cultural and Creative Industries. I taught programming for interactive art and mobile applications for creative projects.</p><a href="https://cci.ncut.edu.tw/p/412-1024-2896.php?Lang=zh-tw">Faculty archive (in Chinese) ↗</a></div></article>
+</section>
+</main>
+<footer><span>Meng Chiang</span><a href="https://github.com/MengChiang">@MengChiang ↗</a></footer>
+<script>
+const slider = document.getElementById('time');
+function displayTime(){
+  const t = Number(slider.value);
+  const label = t < 3.9 ? 'Cutting' : t < 8.3 ? 'Shaping' : 'Plating';
+  document.getElementById('cursor').setAttribute('transform','translate('+((t-6)*30)+' 0)');
+  document.getElementById('action').value = t.toFixed(1)+' s · '+label;
+  slider.setAttribute('aria-valuetext',t.toFixed(1)+' seconds, '+label);
+}
+slider.addEventListener('input',displayTime);
+displayTime();
+</script>
+</body></html>
