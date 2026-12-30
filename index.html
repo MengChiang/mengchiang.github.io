@@ -3,25 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meng Chiang — Cloud Engineering &amp; Computer Vision</title>
-<meta name="description" content="Meng Chiang, a cloud engineer and PhD candidate at National Taiwan Normal University. Azure, AI security, and action recognition in video.">
+<title>Meng Chiang | Saitama, Japan</title>
+<meta name="description" content="I go by Morris. I’m a cloud engineer from Taiwan, now based in Saitama. I develop business applications on Azure. I’m interested in how to keep internal documents private when people use AI to search them.">
 <link rel="canonical" href="https://mengchiang.github.io/">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="en" href="https://mengchiang.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://mengchiang.github.io/zh/">
+<link rel="alternate" hreflang="ja" href="https://mengchiang.github.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://mengchiang.github.io/">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<header><a class="logo" href="./" aria-label="Meng Chiang home"><img src="mark.svg" width="36" height="36" alt="">Meng Chiang</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#background">Background</a><a href="https://github.com/MengChiang">GitHub ↗</a></nav></header>
+<header><a class="logo" href="./" aria-label="Meng Chiang"><img src="mark.svg" width="36" height="36" alt="">Meng Chiang</a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#background">Background</a><a href="https://github.com/MengChiang">GitHub ↗</a></nav>
+<nav class="languages" aria-label="Language"><a lang="en" hreflang="en" href="./" aria-current="page">English</a><a lang="zh-Hant" hreflang="zh-Hant" href="./zh/">繁體中文</a><a lang="ja" hreflang="ja" href="./ja/">日本語</a></nav></header>
 <main>
 <section class="hero">
-<div><p class="label">Cloud engineering &amp; computer vision</p>
+<div><p class="label">Saitama, Japan</p>
 <h1>Meng Chiang</h1>
-<p class="lead">I build cloud systems on Azure and study how computers recognize actions in video.</p>
-<p>At National Taiwan Normal University, I’m a PhD candidate working on a question that sounds simple until you watch a sushi chef at work. Where does one movement end and the next begin?</p>
-</div>
+<p class="lead">I go by Morris. I’m a cloud engineer from Taiwan, now based in Saitama.</p>
+<p>I develop business applications on Azure. I’m interested in how to keep internal documents private when people use AI to search them.</p>
+<p>For my PhD at National Taiwan Normal University, I study how to identify individual steps in videos of sushi chefs at work.</p></div>
 <figure>
-<figcaption><span>Action localization</span><span>Fig. 01</span></figcaption>
-<svg id="plot" viewBox="0 0 400 172" role="img" aria-label="Illustrative action scores over twelve seconds. The highest score moves from cutting to shaping to plating.">
+<figcaption><span>Action timing</span><span>Fig. 01</span></figcaption>
+<svg id="plot" viewBox="0 0 400 172" role="img" aria-label="Three example action scores over twelve seconds.">
 <defs><pattern id="grid" width="30" height="25" patternUnits="userSpaceOnUse" x="20" y="10"><path d="M0 25V0H30" fill="none" stroke="#375264" stroke-width="1"/></pattern></defs>
 <rect x="20" y="10" width="360" height="126" fill="url(#grid)"/>
 <g fill="none" stroke-width="2.8">
@@ -37,21 +42,15 @@
 <div class="readout"><output id="action" for="time">6.0 s · Shaping</output><small>Illustrative data</small></div>
 </figure>
 </section>
-<section id="work"><h2>Selected work</h2>
-<article><div class="label">01 / Research</div><div><h3>NUYL Sushi</h3>
-<p>A short clip can tell us what a chef is doing. An unedited recording also asks us to find when it happens. I work on both tasks, from converting video annotations to comparing recognition results across participants.</p>
-<p>The public repository includes the research code and evaluation workflow. Participant recordings and sensor data stay private.</p>
-<a href="https://github.com/lemonlab-ai/nuyl-sushi">Explore the research code ↗</a></div></article>
-<article><div class="label">02 / Windows</div><div><h3>Network Traffic Guard</h3>
-<p>My PC can stay connected to Wi-Fi while traffic moves to a metered connection. I built a Windows tray app that shows the default route, tracks network usage, and alerts me when the route changes.</p>
-<a href="https://github.com/MengChiang/NetworkTrafficGuard">View the Windows app ↗</a></div></article>
-<article><div class="label">03 / Current interests</div><div><h3>Access control for enterprise AI</h3>
-<p>When someone loses access to a document, what happens to the answers an AI assistant has already generated from it? I’m interested in how Azure applications handle permission changes across search indexes, cached answers, and conversation history.</p></div></article>
+<section id="work"><h2>Research and software</h2>
+<article><div class="label">Doctoral research</div><div><h3>NUYL Sushi</h3><p>In a short clip of a chef slicing fish, the action is easy to name. In a full recording, I also need to find the frames where the cut starts and ends. My code converts the annotations and evaluates how well models do both jobs.</p><a href="https://github.com/lemonlab-ai/nuyl-sushi">Research code ↗</a></div></article>
+<article><div class="label">Windows utility</div><div><h3>Network Traffic Guard</h3><p>Windows can still show a Wi-Fi connection while my traffic goes through a metered network. I built a tray app to show the active route and warn me when it changes.</p><a href="https://github.com/MengChiang/NetworkTrafficGuard">Source code ↗</a></div></article>
+<article><div class="label">AI security</div><div><h3>Document permissions in AI search</h3><p>Suppose I ask about a report on Monday and lose access on Tuesday. Can I still read the answer in my chat history? I’m interested in how to test that case across search results, cached answers and saved conversations.</p></div></article>
 </section>
-<section id="background"><h2>Education &amp; teaching</h2>
-<article><div class="label">Doctoral research</div><div><h3>National Taiwan Normal University</h3><p>PhD candidate in Computer Science and Information Engineering. My research focuses on video understanding and human action recognition.</p></div></article>
-<article><div class="label">Previous studies</div><div><h3>Niigata University</h3><p>Doctoral studies in the Department of Electrical and Information Engineering, with a focus on Information Engineering. I withdrew before completing the degree.</p></div></article>
-<article><div class="label">Teaching</div><div><h3>National Chin-Yi University of Technology</h3><p>Former adjunct faculty member in the Department of Cultural and Creative Industries. I taught programming for interactive art and mobile applications for creative projects.</p><a href="https://cci.ncut.edu.tw/p/412-1024-2896.php?Lang=zh-tw">Faculty archive (in Chinese) ↗</a></div></article>
+<section id="background"><h2>Education and teaching</h2>
+<article><div class="label">Doctoral research</div><div><h3>National Taiwan Normal University</h3><p>PhD candidate in Computer Science and Information Engineering. I study action recognition in video.</p></div></article>
+<article><div class="label">Previous studies</div><div><h3>Niigata University</h3><p>I studied Information Engineering in the doctoral program in Electrical and Information Engineering. I withdrew before completing the degree.</p></div></article>
+<article><div class="label">Teaching</div><div><h3>National Chin-Yi University of Technology</h3><p>I taught programming for interactive art and mobile apps as an adjunct faculty member in the Department of Cultural and Creative Industries.</p><a href="https://cci.ncut.edu.tw/p/412-1024-2896.php?Lang=zh-tw">Faculty archive (Chinese) ↗</a></div></article>
 </section>
 </main>
 <footer><span>Meng Chiang</span><a href="https://github.com/MengChiang">@MengChiang ↗</a></footer>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>江 孟霖 | 埼玉県在住</title>
+<meta name="description" content="台湾出身の江（ジャン）です。普段は Morris（モリス）と呼ばれています。 Azure を使って業務システムを開発しています。最近は、社内文書の検索に AI を使う際のアクセス制御に関心があります。">
+<link rel="canonical" href="https://mengchiang.github.io/ja/">
+<link rel="alternate" hreflang="en" href="https://mengchiang.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://mengchiang.github.io/zh/">
+<link rel="alternate" hreflang="ja" href="https://mengchiang.github.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://mengchiang.github.io/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="logo" href="./" aria-label="Meng Chiang"><img src="../mark.svg" width="36" height="36" alt="">Meng Chiang</a>
+<nav aria-label="メイン"><a href="#work">研究と開発</a><a href="#background">経歴</a><a href="https://github.com/MengChiang">GitHub ↗</a></nav>
+<nav class="languages" aria-label="言語"><a lang="en" hreflang="en" href="../">English</a><a lang="zh-Hant" hreflang="zh-Hant" href="../zh/">繁體中文</a><a lang="ja" hreflang="ja" href="../ja/" aria-current="page">日本語</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">埼玉県在住</p>
+<h1>江 孟霖</h1>
+<p class="lead">台湾出身の江（ジャン）です。普段は Morris（モリス）と呼ばれています。</p>
+<p>Azure を使って業務システムを開発しています。最近は、社内文書の検索に AI を使う際のアクセス制御に関心があります。</p>
+<p>国立台湾師範大学の博士課程では、寿司職人の手元を撮った映像から、魚を切ったり、寿司を握ったりする動作を認識する方法を研究しています。</p></div>
+<figure>
+<figcaption><span>動作区間の推定</span><span>図 01</span></figcaption>
+<svg id="plot" viewBox="0 0 400 172" role="img" aria-label="魚を切る、握る、盛り付ける動作のスコアを示す12秒間の例。">
+<defs><pattern id="grid" width="30" height="25" patternUnits="userSpaceOnUse" x="20" y="10"><path d="M0 25V0H30" fill="none" stroke="#375264" stroke-width="1"/></pattern></defs>
+<rect x="20" y="10" width="360" height="126" fill="url(#grid)"/>
+<g fill="none" stroke-width="2.8">
+<path stroke="#ffc573" d="M20 123C32 120 35 110 47 57S70 43 79 40 95 14 108 46 120 39 139 79 151 113 175 120 245 117 270 124 335 119 380 125"/>
+<path stroke="#65e3c3" d="M20 128Q50 119 72 125T117 115C147 105 145 44 167 41S189 61 201 38 223 19 237 42 253 34 266 70 294 126 318 122 344 128 380 118"/>
+<path stroke="#afbaff" d="M20 118Q56 129 110 121T182 127 234 121C260 116 264 78 280 62S300 21 311 37 333 12 344 48 358 84 380 112"/>
+</g>
+<path id="cursor" d="M200 8V136" stroke="white" stroke-dasharray="4 3"/>
+<g fill="#b5cbd5" font-size="11" font-family="monospace" text-anchor="middle"><text x="20" y="157">0s</text><text x="110" y="157">3s</text><text x="200" y="157">6s</text><text x="290" y="157">9s</text><text x="380" y="157">12s</text></g>
+</svg>
+<div class="key"><span>切る</span><span>握る</span><span>盛り付ける</span></div>
+<input aria-label="スライダーで時刻を選択" id="time" type="range" min="0" max="12" value="6" step=".1">
+<div class="readout"><output id="action" for="time">6.0 s · 握る</output><small>説明用のデータ</small></div>
+</figure>
+</section>
+<section id="work"><h2>研究と開発</h2>
+<article><div class="label">博士研究</div><div><h3>NUYL Sushi</h3><p>魚を切っている数秒間の映像なら、何をしているかを答えれば済みます。ところが、調理の様子を通して撮った映像では、包丁を入れてから切り終わるまでの区間も探す必要があります。動作のラベルを変換するコードや、モデルの評価に使うスクリプトを公開しています。</p><a href="https://github.com/lemonlab-ai/nuyl-sushi">研究用コード ↗</a></div></article>
+<article><div class="label">Windows 用ツール</div><div><h3>Network Traffic Guard</h3><p>パソコンは Wi-Fi につながったままなのに、通信は従量制の回線に切り替わっている。そんなときに気づけるよう、既定の経路が変わると通知する常駐アプリを作りました。</p><a href="https://github.com/MengChiang/NetworkTrafficGuard">ソースコード ↗</a></div></article>
+<article><div class="label">AI とセキュリティ</div><div><h3>閲覧権限を失った後のチャット履歴</h3><p>月曜日に AI に要約してもらった報告書が、火曜日の異動で読めなくなったとします。前日の要約はどこまで読めるのでしょうか。検索結果、キャッシュ、会話履歴に分けて検証する方法に関心があります。</p></div></article>
+</section>
+<section id="background"><h2>学歴・教育歴</h2>
+<article><div class="label">博士研究</div><div><h3>国立台湾師範大学</h3><p>情報工学系 博士候補生。映像中の動作認識と動作区間の推定を研究しています。</p></div></article>
+<article><div class="label">学歴</div><div><h3>新潟大学</h3><p>大学院自然科学研究科 電気情報工学専攻 情報工学コース 博士後期課程 中途退学。</p></div></article>
+<article><div class="label">教育歴</div><div><h3>国立勤益科技大学</h3><p>文化創意事業系で非常勤教員として、インタラクティブアートのプログラミングやモバイル端末を使った作品制作を教えました。</p><a href="https://cci.ncut.edu.tw/p/412-1024-2896.php?Lang=zh-tw">歴代の非常勤教員一覧（中国語） ↗</a></div></article>
+</section>
+</main>
+<footer><span>Meng Chiang</span><a href="https://github.com/MengChiang">@MengChiang ↗</a></footer>
+<script>
+const slider = document.getElementById('time');
+function displayTime(){
+  const t = Number(slider.value);
+  const label = t < 3.9 ? '切る' : t < 8.3 ? '握る' : '盛り付ける';
+  document.getElementById('cursor').setAttribute('transform','translate('+((t-6)*30)+' 0)');
+  document.getElementById('action').value = t.toFixed(1)+' s · '+label;
+  slider.setAttribute('aria-valuetext',t.toFixed(1)+' 秒、'+label);
+}
+slider.addEventListener('input',displayTime);
+displayTime();
+</script>
+</body></html>
