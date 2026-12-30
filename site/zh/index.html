@@ -1,1 +1,69 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/"><title>Meng Chiang</title><a href="/">Go to the English homepage</a></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>江孟霖 | 日本埼玉</title>
+<meta name="description" content="我是江孟霖，平常大家叫我 Morris。來自台灣，現在住在日本埼玉。 我用 Azure 開發企業系統，最近特別關心公司導入 AI 搜尋後，該怎麼管好內部文件的存取權限。">
+<link rel="canonical" href="https://mengchiang.github.io/zh/">
+<link rel="alternate" hreflang="en" href="https://mengchiang.github.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://mengchiang.github.io/zh/">
+<link rel="alternate" hreflang="ja" href="https://mengchiang.github.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://mengchiang.github.io/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="logo" href="./" aria-label="Meng Chiang"><img src="../mark.svg" width="36" height="36" alt="">Meng Chiang</a>
+<nav aria-label="主選單"><a href="#work">研究與作品</a><a href="#background">學經歷</a><a href="https://github.com/MengChiang">GitHub ↗</a></nav>
+<nav class="languages" aria-label="切換語言"><a lang="en" hreflang="en" href="../">English</a><a lang="zh-Hant" hreflang="zh-Hant" href="../zh/" aria-current="page">繁體中文</a><a lang="ja" hreflang="ja" href="../ja/">日本語</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">日本埼玉</p>
+<h1>江孟霖</h1>
+<p class="lead">我是江孟霖，平常大家叫我 Morris。來自台灣，現在住在日本埼玉。</p>
+<p>我用 Azure 開發企業系統，最近特別關心公司導入 AI 搜尋後，該怎麼管好內部文件的存取權限。</p>
+<p>在臺師大做博士研究時，我常看的是壽司師傅的手。我想知道，電腦能不能從影片裡分辨師傅正在切魚，還是在握壽司。</p></div>
+<figure>
+<figcaption><span>動作時間定位</span><span>圖 01</span></figcaption>
+<svg id="plot" viewBox="0 0 400 172" role="img" aria-label="十二秒內切魚、捏製與擺盤的動作分數示意圖。">
+<defs><pattern id="grid" width="30" height="25" patternUnits="userSpaceOnUse" x="20" y="10"><path d="M0 25V0H30" fill="none" stroke="#375264" stroke-width="1"/></pattern></defs>
+<rect x="20" y="10" width="360" height="126" fill="url(#grid)"/>
+<g fill="none" stroke-width="2.8">
+<path stroke="#ffc573" d="M20 123C32 120 35 110 47 57S70 43 79 40 95 14 108 46 120 39 139 79 151 113 175 120 245 117 270 124 335 119 380 125"/>
+<path stroke="#65e3c3" d="M20 128Q50 119 72 125T117 115C147 105 145 44 167 41S189 61 201 38 223 19 237 42 253 34 266 70 294 126 318 122 344 128 380 118"/>
+<path stroke="#afbaff" d="M20 118Q56 129 110 121T182 127 234 121C260 116 264 78 280 62S300 21 311 37 333 12 344 48 358 84 380 112"/>
+</g>
+<path id="cursor" d="M200 8V136" stroke="white" stroke-dasharray="4 3"/>
+<g fill="#b5cbd5" font-size="11" font-family="monospace" text-anchor="middle"><text x="20" y="157">0s</text><text x="110" y="157">3s</text><text x="200" y="157">6s</text><text x="290" y="157">9s</text><text x="380" y="157">12s</text></g>
+</svg>
+<div class="key"><span>切魚</span><span>捏製</span><span>擺盤</span></div>
+<input aria-label="拖曳時間軸，查看不同時間的動作" id="time" type="range" min="0" max="12" value="6" step=".1">
+<div class="readout"><output id="action" for="time">6.0 s · 捏製</output><small>示意資料</small></div>
+</figure>
+</section>
+<section id="work"><h2>研究與作品</h2>
+<article><div class="label">博士研究</div><div><h3>NUYL Sushi</h3><p>把一小段切魚的畫面剪出來，光看片段就知道師傅在做什麼。換成一整段沒剪過的影片，還得找出師傅何時下刀、何時收刀。我把標註轉換和模型評估的程式整理在 GitHub 上。</p><a href="https://github.com/lemonlab-ai/nuyl-sushi">查看研究程式 ↗</a></div></article>
+<article><div class="label">Windows 工具</div><div><h3>Network Traffic Guard</h3><p>電腦明明還連著 Wi-Fi，流量卻可能已經切到按量計費的網路。我做了一個常駐工作列的小工具，顯示目前的預設路由，切換時就提醒我。</p><a href="https://github.com/MengChiang/NetworkTrafficGuard">查看原始碼 ↗</a></div></article>
+<article><div class="label">AI 資安</div><div><h3>文件權限變了，舊對話怎麼辦？</h3><p>假設我週一請 AI 摘要一份報告，週二就不再有權限讀原文。我想驗證的是，搜尋結果、快取和對話紀錄裡，哪些地方還看得到那份摘要。</p></div></article>
+</section>
+<section id="background"><h2>學歷與教學經歷</h2>
+<article><div class="label">博士研究</div><div><h3>國立臺灣師範大學</h3><p>資訊工程學系博士候選人，研究影片中的動作辨識與時間定位。</p></div></article>
+<article><div class="label">過往就學經歷</div><div><h3>新潟大學</h3><p>曾就讀電氣情報工學博士後期課程，主修情報工學，後來中途退學，未取得學位。</p></div></article>
+<article><div class="label">教學</div><div><h3>國立勤益科技大學</h3><p>曾任文化創意事業系兼任副教授級專業技術人員，教授「互動藝術程式設計」與「行動載具與文創應用」。</p><a href="https://cci.ncut.edu.tw/p/412-1024-2896.php?Lang=zh-tw">歷年兼任教師 ↗</a></div></article>
+</section>
+</main>
+<footer><span>Meng Chiang</span><a href="https://github.com/MengChiang">@MengChiang ↗</a></footer>
+<script>
+const slider = document.getElementById('time');
+function displayTime(){
+  const t = Number(slider.value);
+  const label = t < 3.9 ? '切魚' : t < 8.3 ? '捏製' : '擺盤';
+  document.getElementById('cursor').setAttribute('transform','translate('+((t-6)*30)+' 0)');
+  document.getElementById('action').value = t.toFixed(1)+' s · '+label;
+  slider.setAttribute('aria-valuetext',t.toFixed(1)+' 秒，'+label);
+}
+slider.addEventListener('input',displayTime);
+displayTime();
+</script>
+</body></html>
